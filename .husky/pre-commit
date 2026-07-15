@@ -1,0 +1,16 @@
+# Check ESLint Standards
+echo '👷 Running Linters fix. please wait.....‍♂️'
+npx lint-staged ||
+(
+    echo '❌ You have a problem in your code. Fix linters error ❌
+          Run: npm run lint. add changes and try committing again.';
+    false;
+)
+
+# Run build
+echo '👷 Running build: please wait.... 🚀'
+
+npm run build
+
+echo '👷 No error found: committing this now.... ✨'
+
